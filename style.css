@@ -105,8 +105,6 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 footer small{font-size:12px;color:var(--muted)}
 #social{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font:12px var(--mono)}
 #social a:hover{color:var(--blue)}
-.floating{position:fixed;bottom:20px;right:20px;background:#212b38;border:1px solid #587399;color:#acd0ff;border-radius:50%;width:52px;height:52px;display:grid;place-items:center;font-size:26px;z-index:10;box-shadow:0 10px 30px #0005;transition:background .2s}
-.floating:hover{background:#354965}
 dialog{background:var(--surface);color:var(--white);border:1px solid var(--blue);border-radius:8px;max-width:520px;padding:30px}
 dialog::backdrop{background:#000a}
 [hidden]{display:none!important}
@@ -167,7 +165,6 @@ dialog::backdrop{background:#000a}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .contact{gap:20px}
   .page-intro{padding:40px 0 24px}
-  .floating{right:14px;bottom:14px}
 }
 @media(max-width:420px){
   .brand{font-size:13px;gap:7px}
