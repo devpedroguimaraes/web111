@@ -1,3 +1,66 @@
 <!DOCTYPE html>
 
-<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Pedro Guimarães.dev — sites, sistemas e soluções digitais em Natal e atendimento online." name="description"/><title>Solicitar orçamento | Pedro Guimarães.dev</title><link href="assets/logo.svg" rel="icon"/><link href="style.css" rel="stylesheet"/><script defer="" src="config.js"></script><script defer="" src="app.js"></script></head><body><header><div class="nav wrap"><a class="brand" href="index.html#inicio"><img alt="PG" src="assets/logo.svg"/><span>Pedro Guimarães<b>.dev</b><small>ANÁLISE E DESENVOLVIMENTO</small></span></a><button aria-expanded="false" aria-label="Abrir menu" class="menu">☰</button><nav><a href="index.html#inicio">Início</a><a href="index.html#sobre">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="tecnologias.html">Tecnologias</a><a href="contato.html">Contato</a><a aria-current="page" class="mobile-quote" href="orcamento.html">Solicitar orçamento</a></nav><a aria-current="page" class="btn top" href="orcamento.html">Solicitar orçamento</a></div></header><main id="inicio"><section class="wrap page-intro"><span class="kicker">PEDRO GUIMARÃES.DEV</span><h1>Solicitar orçamento</h1><p>Conte sobre sua ideia e receba uma proposta personalizada.</p><a class="btn outline" href="index.html">← Voltar ao início</a></section><section class="wrap section" id="contato"><div class="contact"><div><span class="kicker">VAMOS CONVERSAR</span><h2>Vamos transformar sua ideia em realidade?</h2><p>Solicite um orçamento personalizado.</p></div><form id="quote"><label>Nome<input name="nome" required=""/></label><label>Serviço<select name="servico"><option>Site profissional</option><option>Landing page</option><option>Sistema personalizado</option><option>Automação</option><option>Manutenção</option></select></label><label>Conte sobre seu projeto<textarea name="descricao" required=""></textarea></label><button class="btn" type="submit">Solicitar orçamento</button><p id="status" role="status"></p><textarea aria-label="Mensagem de orçamento" hidden="" id="message" readonly=""></textarea></form></div></section></main><footer class="wrap"><a class="brand" href="index.html#inicio"><img alt="PG" src="assets/logo.svg"/>Pedro Guimarães<b>.dev</b></a><div id="social"></div><small>© 2026 Pedro Guimarães.dev • Natal – RN • Brasil</small></footer><dialog id="details"><h2 id="detail-title"></h2><p id="detail-text"></p><form method="dialog"><button class="btn">Fechar</button></form></dialog><a aria-label="Solicitar orçamento" class="floating" href="orcamento.html">✆</a></body></html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Pedro Guimarães.dev — sites, sistemas e soluções digitais em Natal e atendimento online." name="description"/><title>Solicitar orçamento | Pedro Guimarães.dev</title><link href="assets/logo.svg" rel="icon"/><link href="style.css?v=15" rel="stylesheet"/><script defer="" src="config.js?v=14"></script><script defer="" src="app.js?v=15"></script><script defer="" src="code-background.js?v=10"></script></head><body><header class="site-header"><div class="nav wrap"><a class="brand" data-brand href="index.html#inicio"><span class="brand-mark" aria-hidden="true"></span><span>Pedro Guimarães<b>.dev</b></span></a><button aria-expanded="false" aria-label="Abrir menu" aria-controls="main-nav" class="menu">☰</button><nav aria-label="Navegação principal" id="main-nav"><a href="index.html#inicio">Início</a><a href="index.html#sobre">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="tecnologias.html">Tecnologias</a><a href="contato.html">Contato</a><a aria-current="page" class="mobile-quote" href="orcamento.html">Solicitar orçamento</a></nav><a aria-current="page" class="btn outline top" href="orcamento.html">Solicitar orçamento</a></div></header><main id="inicio"><section class="wrap page-intro"><span class="kicker">PEDRO GUIMARÃES.DEV</span><h1>Solicitar orçamento</h1><p>Conte sobre sua ideia e receba uma proposta personalizada.</p><a class="btn outline" href="index.html">← Voltar ao início</a></section><section class="wrap section" id="contato"><div class="contact quote-panel">
+  <div class="quote-intro">
+    <span class="kicker">VAMOS CONVERSAR</span>
+    <h2>Vamos transformar sua ideia em <span>realidade?</span></h2>
+    <p>Conte um pouco sobre o que você precisa. Vamos encontrar a solução certa para o seu projeto.</p>
+    <div class="quote-progress-box">
+      <div class="quote-progress-head"><strong>Seu orçamento</strong><span id="quote-progress-text" aria-live="polite">0 de 3 preenchidos</span></div>
+      <div class="quote-progress-track" role="progressbar" aria-label="Progresso do formulário" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span></span></div>
+      <ul class="quote-checklist">
+        <li data-quote-field="servico"><span aria-hidden="true"></span> Escolha o serviço</li>
+        <li data-quote-field="nome"><span aria-hidden="true"></span> Informe seu nome</li>
+        <li data-quote-field="descricao"><span aria-hidden="true"></span> Descreva sua ideia</li>
+      </ul>
+    </div>
+    <div class="quote-note"><span class="quote-note-icon" aria-hidden="true">↗</span><p><strong>Uma conversa, não um compromisso.</strong><br/>Seu pedido inicia uma conversa para alinharmos escopo, prazo e investimento.</p></div>
+  </div>
+  <form id="quote" class="quote-form">
+    <fieldset class="quote-services">
+      <legend>O que você precisa?</legend>
+      <p class="quote-field-intro">Escolha a opção que mais combina com seu projeto.</p>
+      <div class="quote-options">
+<label class="quote-option">
+  <input type="radio" name="servico" value="Site profissional" data-hint="Conte o tipo de negócio, as páginas e a identidade visual desejada." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">▣</span><span class="quote-option-text"><strong>Site profissional</strong><small>Presença digital para sua empresa.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option">
+  <input type="radio" name="servico" value="Landing page" data-hint="Conte o produto, serviço ou campanha que você quer divulgar." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">↗</span><span class="quote-option-text"><strong>Landing page</strong><small>Uma página focada em conversão.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option">
+  <input type="radio" name="servico" value="Sistema personalizado" data-hint="Descreva o processo que você precisa gerenciar e as funções do sistema." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">⌘</span><span class="quote-option-text"><strong>Sistema personalizado</strong><small>Soluções web sob medida.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option">
+  <input type="radio" name="servico" value="Automação" data-hint="Conte quais tarefas você quer automatizar e quais ferramentas utiliza." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">ϟ</span><span class="quote-option-text"><strong>Automação</strong><small>Simplifique tarefas repetitivas.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option">
+  <input type="radio" name="servico" value="Manutenção" data-hint="Informe o que precisa de ajustes, melhorias ou correções." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">⚙</span><span class="quote-option-text"><strong>Manutenção</strong><small>Melhore um site ou sistema existente.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option">
+  <input type="radio" name="servico" value="Mídia digital para eventos" data-hint="Informe o tipo e a data do evento, as fotos, as mensagens e onde a página será exibida (TV ou outros dispositivos)." data-service="midia-eventos" required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">▧</span><span class="quote-option-text"><strong>Mídia digital para eventos</strong><small>Páginas de recepção com fotos e mensagens.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+<label class="quote-option quote-option-unsure">
+  <input type="radio" name="servico" value="Ainda não sei" data-hint="Conte seu objetivo e o que você gostaria de resolver." required/>
+  <span class="quote-option-body"><span class="quote-option-symbol" aria-hidden="true">?</span><span class="quote-option-text"><strong>Ainda não sei</strong><small>Ajuda para definir a melhor solução.</small></span><span class="quote-option-check" aria-hidden="true"></span></span>
+</label>
+      </div>
+    </fieldset>
+    <label class="quote-label" for="quote-name">Seu nome<input id="quote-name" name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required/></label>
+    <label class="quote-label" for="quote-description">Conte sobre seu projeto<textarea id="quote-description" name="descricao" placeholder="Ex.: Preciso de um site para divulgar meus serviços..." aria-describedby="quote-hint" required></textarea></label>
+    <p id="quote-hint" class="quote-hint">Descreva sua ideia com suas próprias palavras.</p>
+    <button class="btn quote-submit" type="submit"><span>Solicitar orçamento</span><span class="quote-arrow" aria-hidden="true">→</span></button>
+    <p class="quote-privacy">Você poderá revisar a mensagem antes de enviá-la.</p>
+    <p id="status" class="quote-status" role="status"></p>
+    <div id="quote-message-panel" class="quote-message-panel" hidden>
+      <label for="message">Sua mensagem</label>
+      <textarea id="message" readonly></textarea>
+      <button class="btn outline quote-copy" type="button">Copiar mensagem</button>
+    </div>
+  </form>
+</div></section></main><footer class="wrap"><a class="brand" data-brand href="index.html#inicio"><span class="brand-mark" aria-hidden="true"></span><span>Pedro Guimarães<b>.dev</b></span></a><div id="social"></div><small>© 2026 Pedro Guimarães.dev • Natal – RN • Brasil</small></footer><dialog id="details"><h2 id="detail-title"></h2><p id="detail-text"></p><form method="dialog"><button class="btn">Fechar</button></form></dialog><a aria-label="Solicitar orçamento" class="floating" href="orcamento.html">✆</a></body></html>
